@@ -9,7 +9,7 @@ FeedFlow is a mobile application that automatically personalizes your Instagram 
 
 ## 📲 Download APK
 
-👉 **[Download FeedFlow APK](https://expo.dev/accounts/anuragflexop/projects/feedflow/builds/17b50c10-8970-44d1-a0db-62763b8bb335)**
+👉 **[Download FeedFlow APK](https://expo.dev/accounts/anuragflexop/projects/feedflow/builds/b499f869-9386-4503-a045-7fd92c95c593)**
 
 ---
 
